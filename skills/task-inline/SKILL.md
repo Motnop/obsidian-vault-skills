@@ -1,6 +1,6 @@
 ---
 name: task-inline
-description: 'Create and format GTD tasks with proper #task/ and #category/ tags. INVOKE when user wants to capture, create, or manage any task. Triggers: "add task", "create task", "todo", "inbox", "next action", "waiting for", "someday", "one-off", "idea", "добавь задачу", "запомни задачу", "нужно сделать", "создай таск", "поставь в очередь", "делегировал", "когда-нибудь", "следующее действие", "в инбокс".'
+description: 'Create and format GTD tasks with proper #task/ and #category/ tags for quick capture and daily notes. INVOKE when user wants to capture a task, add an inbox item, or create a simple one-off/next_action/waiting_for/someday task. Triggers: "add task", "create task", "todo", "inbox", "next action", "waiting for", "someday", "one-off", "idea", "добавь задачу", "запомни задачу", "нужно сделать", "создай таск", "поставь в очередь", "делегировал", "когда-нибудь", "следующее действие", "в инбокс". NOT for project plans, dependencies or scheduling — use task-plan.'
 ---
 
 # Task Creator

@@ -7,7 +7,7 @@ description: 'Create and manage project notes. Two types: single and longform. I
 
 A project is a finite unit of work with a clear objective, a deliverable that defines "done", and an end. System notes (categories, meta-notes, problems, hierarchies) never end; a project always does.
 
-For project tasks use the `task-note` skill.
+For project plan tasks (checkboxes in the project note, dependencies, schedule) use the `task-plan` skill. For standalone task notes and milestones in `base/tasks` use `task-note`.
 
 ## Commands
 
